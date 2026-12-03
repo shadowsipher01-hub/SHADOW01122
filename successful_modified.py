@@ -13,7 +13,7 @@ from telebot import TeleBot, types
 # ==============================================================================
 # 🎯 यहाँ अपनी डिटेल्स डालें (या Railway Variables के ज़रिए सेट करें)
 # ==============================================================================
-API_TOKEN = os.getenv('BOT_TOKEN', '8950824210:AAEOO4tCjVcUoepjUL-WgIkJ6KHM5aLJ6Z0')  # 👈 'YOUR_BOT_TOKEN_HERE' की जगह अपना Token डालें
+API_TOKEN = os.getenv('BOT_TOKEN', '8914420288:AAE7afdPaNot97MZm6XCfIoD79gNrsL6xkg')  # 👈 'YOUR_BOT_TOKEN_HERE' की जगह अपना Token डालें
 OWNER_ID = int(os.getenv('OWNER_ID', 8871858054))          # 👈 8871858054 की जगह अपनी Telegram Chat ID डालें
 # ==============================================================================
 
